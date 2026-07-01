@@ -1,0 +1,661 @@
+;Stuttgart Stadt- and S-Bahn:STU
+# Funicular
+:Seilbahn:#FD8812
+Südheimer Platz
+Waldfriedhof
+# Rack railway
+:Zacke:#FD8812
+Marienplatz
+Liststr.
+Pfaffenweg
+Wielandshöhe
+Haigst
+Nägelestr.
+Zahnradbahnhof
+Degerloch
+# Metro
+:U1:#CD9C72
+Heslach Vogelrain
+Südheimer Platz
+Bihlplatz
+Erwin-Schoettle-Platz
+Marienplatz
+Österreichischer Platz
+Rotebühlplatz
+Berliner Platz
+Börsenplatz
+Hauptbahnhof
+Staatsgalerie
+Neckartor
+Stöckach
+Metzstr.
+Mineralbäder
+Mercedesstr.
+Bad Cannstatt Wilhelmsplatz
+Uff-Kirchhof
+Augsburger Platz
+Nürnberger Str.
+Antwerpener Str.
+Beskidenstr.
+Höhenstr.
+Esslinger Str.
+Schwabenlandhalle
+Fellbach Lutherkirche
+# Metro
+:U2:#F36F33
+Botnang
+Eltinger Str.
+Millöckerstr.
+Beethovenstr.
+Lindpaintnerstr.
+Herderplatz
+Vogelsang
+Arndt-/Spittastr.
+Schwab-/Bebelstr.
+Schloss-/Johannesstr.
+Berliner Platz
+Rotebühlplatz
+Rathaus
+Charlottenplatz
+Staatsgalerie
+Neckartor
+Stöckach
+Metzstr.
+Mineralbäder
+Mercedesstr.
+Bad Cannstatt Wilhelmsplatz
+Daimlerplatz
+Kursaal
+Gnesener Str.
+Obere Ziegelei
+Hauptfriedhof
+Steinhaldenfeld
+Neugereut
+# Metro
+:U3:#946342
+Vaihingen Bahnhof
+Jurastr.
+Wallgraben
+SSB-Zentrum
+Vaihinger Str.
+Möhringen Bahnhof
+Sigmaringer Str.
+Plieninger Str.
+Salzäcker
+Landhaus
+Plieningen
+# Metro
+:U4:#7A67AE
+Hölderlinplatz
+Russische Kirche
+Rosenberg-/Seidenstr.
+Berliner Platz
+Rotebühlplatz
+Rathaus
+Charlottenplatz
+Staatsgalerie
+Neckartor
+Stöckach
+Karl-Olga-Krankenhaus
+Bergfriedhof
+Ostendplatz
+Ostheim Leo-Vetter-Bad
+Gaisburg
+Wangener-/Landhausstr.
+Brendle
+Im Degen
+Inselstr.
+Wasenstr.
+Untertürkheim Bahnhof
+# Metro
+:U5:#00B9F1
+Killesberg
+Pragfriedhof
+Stadtbibliothek
+Hauptbahnhof
+Schlossplatz
+Charlottenplatz
+Olgaeck
+Dobelstr.
+Bopser
+Weinsteige
+Degerloch
+Degerloch Albstr.
+Peregrinastr.
+Sonnenberg
+Riedsee
+Möhringen Bahnhof
+Vaihinger Str.
+Rohrer Weg
+Möhringen Freibad
+Leinfelden Frank
+Unteraichen
+Leinfelden Bahnhof
+Leinfelden Neuer Markt
+# Metro
+:U6:#EC028D
+Gerlingen
+Siedlung
+Breitwiesen
+Giebel
+Salamanderweg
+Bergheimer Hof
+Wolfbusch
+Rastatter Str.
+Weilimdorf Löwen-Markt
+Landauer Str.
+Feuerbach Pfostenwäldle
+Sportpark Feuerbach
+Föhrich
+Wilhelm-Geiger-Platz
+Feuerbach Bahnhof
+Maybachstr.
+Pragsattel
+Löwentorbrücke
+Pragfriedhof
+Stadtbibliothek
+Hauptbahnhof
+Schlossplatz
+Charlottenplatz
+Olgaeck
+Dobelstr.
+Bopser
+Weinsteige
+Degerloch
+Degerloch Albstr.
+Peregrinastr.
+Sonnenberg
+Riedsee
+Möhringen Bahnhof
+Vaihinger Str.
+Rohrer Weg
+Möhringen Freibad
+Fasanenhof
+Europaplatz
+EnBW City
+Schelmenwasen
+Stadionstr.
+Messe West
+Flughafen/Messe
+# Metro
+:U7:#0EB48D
+Mönchfeld
+Freiberg
+Suttnerstr.
+Himmelsleiter
+Tapachstr.
+Fürfelder Str.
+Schozacher Str.
+Zuffenhausen Kelterplatz
+Hohensteinstr.
+Friedrichswahl
+Borsigstr.
+Sieglestr.
+Pragsattel
+Löwentorbrücke
+Pragfriedhof
+Stadtbibliothek
+Hauptbahnhof
+Schlossplatz
+Charlottenplatz
+Olgaeck
+Dobelstr.
+Bopser
+Waldau
+Ruhbank
+Silberwald
+Sillenbuch
+Schemppstr.
+Bockelstr.
+Heumaden
+Ruit
+Zinsholz
+Parksiedlung
+Scharnhauser Park
+Kreuzbrunnen
+Technische Akademie
+Nellingen Ostfildern
+# Metro
+:U8:#BFB778
+Vaihingen Bahnhof
+Jurastr.
+Wallgraben
+SSB-Zentrum
+Vaihinger Str.
+Möhringen Bahnhof
+Riedsee
+Sonnenberg
+Peregrinastr.
+Degerloch Albstr.
+Degerloch
+Weinsteige
+Waldau
+Ruhbank
+Silberwald
+Sillenbuch
+Schemppstr.
+Bockelstr.
+Heumaden
+Ruit
+Zinsholz
+Parksiedlung
+Scharnhauser Park
+Kreuzbrunnen
+Technische Akademie
+Nellingen Ostfildern
+# Metro
+:U9:#FFD303
+Botnang
+Eltinger Str.
+Millöckerstr.
+Beethovenstr.
+Lindpaintnerstr.
+Herderplatz
+Vogelsang
+Arndt-/Spittastr.
+Schwab-/Bebelstr.
+Schloss-/Johannesstr.
+Berliner Platz
+Börsenplatz
+Hauptbahnhof
+Staatsgalerie
+Neckartor
+Stöckach
+Karl-Olga-Krankenhaus
+Bergfriedhof
+Raitelsberg
+Schlachthof
+Wangener-/Landhausstr.
+Brendle
+Im Degen
+Inselstr.
+Wasenstr.
+Wangen Marktplatz
+Stadtwerke Stuttgart
+Hedelfingen
+# Metro
+:U11:#949599
+Neckarpark Stadion
+Cannstatter Wasen
+Mercedesstr.
+Mineralbäder
+Metzstr.
+Stöckach
+Neckartor
+Staatsgalerie
+>Hauptbahnhof
+>Börsenplatz
+>Berliner Platz
+>Rotebühlplatz
+>Rathaus
+>Charlottenplatz>Staatsgalerie
+# Metro
+:U12:#85BBE5
+Neckargröningen Remseck
+Brückenstr.
+Mühle
+Hornbach
+Mühlhausen
+Auwiesen
+Hofen
+Max-Eyth-See
+Wagrainäcker
+Bottroper Str.
+Hallschlag
+Riethmüllerhaus
+Züricher Str.
+Löwentor
+Nordbahnhof
+Mittnachtstr.
+Milchhof
+Budapester Platz
+Hauptbahnhof
+Schlossplatz
+Charlottenplatz
+Olgaeck
+Dobelstr.
+Bopser
+Weinsteige
+Degerloch
+Degerloch Albstr.
+Peregrinastr.
+Sonnenberg
+Riedsee
+Möhringen Bahnhof
+Vaihinger Str.
+SSB-Zentrum
+Wallgraben
+Lapp Kabel
+Dürrlewang
+# Metro
+:U13:#F69EB3
+Feuerbach Pfostenwäldle
+Sportpark Feuerbach
+Föhrich
+Wilhelm-Geiger-Platz
+Feuerbach Bahnhof
+Maybachstr.
+Pragsattel
+Löwentor
+Rosensteinpark
+Glockenstr.
+Rosensteinbrücke
+Wilhelma
+Mercedesstr.
+Bad Cannstatt Wilhelmsplatz
+Uff-Kirchhof
+Ebitzweg
+Kienbachstr.
+Blick
+Eszet
+Schlotterbeckstr.
+Untertürkheim Bahnhof
+Wasenstr.
+Wangen Marktplatz
+Stadtwerke Stuttgart
+Hedelfingen
+# Metro
+:U14:#69BD52
+Mühlhausen
+Auwiesen
+Hofen
+Max-Eyth-See
+Wagrainäcker
+Elbestr.
+Freibergstr.
+Münster Rathaus
+Münster Viadukt
+Kraftwerk Münster
+Mühlsteg
+Rosensteinbrücke
+Wilhelma
+Mineralbäder
+Metzstr.
+Stöckach
+Neckartor
+Staatsgalerie
+Charlottenplatz
+Rathaus
+Österreichischer Platz
+Marienplatz
+Erwin-Schoettle-Platz
+Bihlplatz
+Südheimer Platz
+Heslach Vogelrain
+Waldeck
+Kaltental
+Engelboldstr.
+Vaihingen Viadukt
+Fauststr.
+Vaihingen Schillerplatz
+Vaihingen Bahnhof
+# Metro
+:U15:#015BAA
+Stammheim
+Korntaler Str.
+Heutingsheimer Str.
+Wimpfener Str.
+Salzwiesenstr.
+Kirchtalstr.
+Zuffenhausen Rathaus
+Hohensteinstr.
+Friedrichswahl
+Borsigstr.
+Sieglestr.
+Pragsattel
+Löwentorbrücke
+Pragfriedhof
+Stadtbibliothek
+Hauptbahnhof
+Schlossplatz
+Charlottenplatz
+Olgaeck
+Eugensplatz
+Heidehofstr.
+Stafflenbergstr.
+Bubenbad
+Payerstr.
+Geroksruhe
+Stelle
+Ruhbank
+Silberwald
+Sillenbuch
+Schemppstr.
+Bockelstr.
+Heumaden
+# Metro
+:U16:#C4C030
+Giebel
+Salamanderweg
+Bergheimer Hof
+Wolfbusch
+Rastatter Str.
+Weilimdorf Löwen-Markt
+Landauer Str.
+Feuerbach Pfostenwäldle
+Sportpark Feuerbach
+Föhrich
+Wilhelm-Geiger-Platz
+Feuerbach Bahnhof
+Maybachstr.
+Pragsattel
+Löwentor
+Rosensteinpark
+Glockenstr.
+Rosensteinbrücke
+Wilhelma
+Mercedesstr.
+Bad Cannstatt Wilhelmsplatz
+Uff-Kirchhof
+Augsburger Platz
+Nürnberger Str.
+Antwerpener Str.
+Beskidenstr.
+Höhenstr.
+Esslinger Str.
+Schwabenlandhalle
+Fellbach Lutherkirche
+# Metro
+:U19:#FDB812
+Neckarpark Stadion
+Cannstatter Wasen
+Bad Cannstatt Wilhelmsplatz
+Daimlerplatz
+Kursaal
+Gnesener Str.
+Obere Ziegelei
+Hauptfriedhof
+Steinhaldenfeld
+Neugereut
+# S-Bahn
+:S1:#59AF41
+Herrenberg
+Nufringen
+Gärtringen
+Ehningen
+Hulb
+Böblingen
+Goldberg
+Rohr
+Vaihingen Bahnhof
+Österfeld
+Universität
+Schwabstr.
+Feuersee
+Stadtmitte
+Hauptbahnhof
+Bad Cannstatt Wilhelmsplatz
+Neckarpark
+Untertürkheim Bahnhof
+Obertürkheim
+Mettingen
+Esslingen
+Oberesslingen
+Zell
+Altbach
+Plochingen
+Wernau
+Wendlingen
+Ötlingen
+Kirchheim
+# Metro
+:S2:#ED1D2A
+Schorndorf
+Weiler
+Winterbach
+Geradstetten
+Grunbach
+Beutelsbach
+Endersbach
+Stetten-Beinstein
+Rommelshausen
+Waiblingen
+Fellbach
+Sommerrain
+Nürnberger Str.
+Bad Cannstatt Wilhelmsplatz
+Hauptbahnhof
+Stadtmitte
+Feuersee
+Schwabstr.
+Universität
+Österfeld
+Vaihingen Bahnhof
+Rohr
+Oberaichen
+Leinfelden Bahnhof
+Echterdingen
+Flughafen/Messe
+Filderstadt
+# Metro
+:S3:#F36F33
+Backnang
+Maubach
+Nellmersbach
+Winnenden
+Schwaikheim
+Neustadt-Hohenacker
+Waiblingen
+Fellbach
+Sommerrain
+Nürnberger Str.
+Bad Cannstatt Wilhelmsplatz
+Hauptbahnhof
+Stadtmitte
+Feuersee
+Schwabstr.
+Universität
+Österfeld
+Vaihingen Bahnhof
+Rohr
+Oberaichen
+Leinfelden Bahnhof
+Echterdingen
+Flughafen/Messe
+# Metro
+:S4:#0166B3
+Backnang
+Burgstall
+Kirchberg
+Erdmannhausen
+Marbach
+Benningen
+Freiberg
+Favoritepark
+Ludwigsburg
+Kornwestheim
+Zuffenhausen
+Feuerbach Bahnhof
+Nordbahnhof
+Hauptbahnhof
+Stadtmitte
+Feuersee
+Schwabstraße
+# Metro
+:S5:#00ACDB
+Bietigheim-Bissingen
+Tamm
+Asperg
+Ludwigsburg
+Kornwestheim
+Zuffenhausen
+Feuerbach Bahnhof
+Nordbahnhof
+Hauptbahnhof
+Stadtmitte
+Feuersee
+Schwabstraße
+# Metro
+:S6:#844C00
+Weil der Stadt
+Malmsheim
+Renningen
+Rutesheim
+Leonberg
+Höfingen
+Ditzingen
+Weilimdorf
+Korntal
+Neuwirtshaus
+Zuffenhausen
+Feuerbach Bahnhof
+Nordbahnhof
+Hauptbahnhof
+Stadtmitte
+Feuersee
+Schwabstraße
+# Metro
+:S11:#59AF41
+Herrenberg
+Nufringen
+Gärtringen
+Ehningen
+Hulb
+Böblingen
+Goldberg
+Rohr
+Vaihingen Bahnhof
+Österfeld
+Universität
+Schwabstr.
+Feuersee
+Stadtmitte
+Hauptbahnhof
+Bad Cannstatt Wilhelmsplatz
+Neckarpark
+# Metro
+:S60:#8B8E09
+Böblingen
+Sindelfingen
+Maichingen
+Maichingen Nord
+Magstadt
+Renningen Süd
+Renningen
+Rutesheim
+Leonberg
+Höfingen
+Ditzingen
+Weilimdorf
+Korntal
+Neuwirtshaus
+Zuffenhausen
+Feuerbach Bahnhof
+Nordbahnhof
+Hauptbahnhof
+Stadtmitte
+Feuersee
+Schwabstraße
+# Metro
+:S62:#C4792F
+Weil der Stadt
+Malmsheim
+Renningen
+Rutesheim
+Leonberg
+Höfingen
+Ditzingen
+Weilimdorf
+Korntal
+Neuwirtshaus
+Zuffenhausen

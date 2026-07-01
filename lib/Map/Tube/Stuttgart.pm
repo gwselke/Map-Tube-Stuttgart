@@ -3,7 +3,7 @@
 #
 # Author: Gisbert W. Selke, TapirSoft Selke & Selke GbR.
 #
-# Copyright (C) 2025-2026 Gisbert W. Selke. All rights reserved.
+# Copyright (C) 2025--2026 Gisbert W. Selke. All rights reserved.
 # This package is free software; you can redistribute it and/or
 # modify it under the same terms as Perl itself.
 #
@@ -16,7 +16,7 @@ use version 0.77 ( );
 use strict;
 use warnings;
 
-our $VERSION = version->declare('v0.1.3');
+our $VERSION = version->declare('v0.1.4');
 
 =encoding utf8
 
@@ -36,25 +36,27 @@ with 'Map::Tube';
 
 =head1 SYNOPSIS
 
-	use Map::Tube::Stuttgart;
-	my $tube = Map::Tube::Stuttgart->new( );
+  use Map::Tube::Stuttgart;
+  my $tube = Map::Tube::Stuttgart->new( );
 
-	my $route = $tube->get_shortest_route('Wilhelma', 'Bopser')->preferred( );
+  my $route = $tube->get_shortest_route('Wilhelma', 'Bopser')->preferred( );
 
-	print "Route: $route\n";
+  print "Route: $route\n";
 
 =head1 DESCRIPTION
 
 This module allows to find the shortest route between any two given tube
-stations in Stuttgart. All interesting methods are provided by the role
-L<Map::Tube>.
+stations in the Stuttgart area. Tube, S-Bahn, rack railway, and funiculars
+are covered.
+
+All interesting methods are provided by the role L<Map::Tube>.
 
 =head1 METHODS
 
 =head2 CONSTRUCTOR
 
-	use Map::Tube::Stuttgart;
-	my $tube = Map::Tube::Stuttgart->new( );
+  use Map::Tube::Stuttgart;
+  my $tube = Map::Tube::Stuttgart->new( );
 
 The only argument, C<xml>, is optional; if specified, it should be a code ref
 to a function that returns either the path the XML map file, or a string
@@ -80,6 +82,16 @@ L<https://github.com/gwselke/Map-Tube-Stuttgart/issues>. I will be
 notified and then you'll automatically be notified of progress on your
 bug when (and if) I make changes.
 
+=head1 CONTRIBUTING
+
+The Perl code as such is fairly trivial (which does not imply free of bugs), so there
+is probably little opportunity to contribute interesting things. However, the tube lines
+and stations will probably evolve. I would be grateful to be informed about any such changes
+(or, indeed, of errors of mine). The best way to contribute is to create an issue and to
+list any updated line and station information in plain UTF-8 text, or to attach this
+information in a plain text file. Do not change the XML file, since this is mechanically
+generated from a different, internal file format.
+
 =head1 AUTHOR
 
 Gisbert W. Selke, TapirSoft Selke & Selke GbR.
@@ -92,7 +104,7 @@ the same terms as Perl itself.
 
 =head1 SEE ALSO
 
-L<Map::Tube>, L<Map::Tube::GraphViz>.
+L<Map::Tube>, L<Map::Tube::GraphViz>, L<Map::Tube::CLI>.
 
 =cut
 
